@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Specificity</title>
+    <style>
+        * {
+            color: black;
+        }
+
+        #pera1 {
+            color: blue;
+        }
+
+        .pera{
+            background: #000;
+            color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- there is a score of the CSS Selector 
+     1. inline selector: 1000
+     2. id selector : 100
+     3. class selector : 10
+     4. tag selector : 1
+     5. universal selector : 0 -->
+    <p id="pera1" class="pera" style ="color:red" >Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis
+        dolorum, optio magnam incidunt
+        consequuntur voluptate doloremque amet quibusdam corporis illo, animi, nobis dolorem quam unde eos? Facere culpa
+        magnam aspernatur.</p>
+</body>
+
+</html>

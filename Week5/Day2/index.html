@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position</title>
+    <style>
+        .cont {
+            height: 1200px;
+            padding: 20px;
+            border: 2px solid black;
+
+            top: 10px;
+
+
+        }
+
+        .static {
+
+            /* static position is a by default position it does not effect any element  */
+            position: static;
+            border: 1px solid;
+            background-color: red;
+            color: white;
+            height: 50px;
+        }
+
+
+        .relative {
+            position: relative;
+            /* height: 50px; */
+            background-color: blue;
+            top: 50px;
+            left: 80px;
+            padding: 20px;
+        }
+
+
+
+        /* IT ALWAYS takes masurments from parents  */
+        .absolute{
+            padding: 20px;
+            position: absolute;
+            top: 10px;
+            right: 50px;
+            /* border: 3px solid rgb(153, 24, 189);
+            
+            */
+            background-color: darkmagenta;
+        }
+
+        .fixed{
+            position: fixed;
+            padding: 50px;
+            background-color: red;
+            border-radius: 50px;
+
+        }
+
+        .sticky{
+           /* background-color: yellow;
+           /* height: 500px; */
+           top: 0px;
+           position: sticky;
+           padding: 20px;
+           background-color: #7d5d5d;
+
+        } 
+
+        .footer{
+            background-color: blue;
+            height: 1000px;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <div class="cont">
+        <div class="static">static Position</div>
+        <div class="relative">relative Position</div>
+        <div class="absolute">absolute Position</div>
+        <div class="fixed">fixed Position</div>
+    </div>
+
+
+    <div class="cont">
+    
+        <div class="sticky">
+            sticky Position
+        </div>
+    </div>
+
+    <div class="footer">
+        hii iam footer 
+    </div>
+
+</body>
+
+</html>

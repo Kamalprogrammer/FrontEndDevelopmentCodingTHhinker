@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo class</title>
+    <!-- apply new State to html element
+ 
+:pseudoclass (hover)     -->
+    <style>
+        button:hover {
+            background-color: #d62b2b;
+            border: none;
+        }
+
+        button:active {
+            background-color: rgb(38, 187, 43);
+        }
+
+        input:focus {
+            background-color: rgb(188, 73, 192);
+        }
+
+        /* even:2n, odd:2n+1, all:n */
+        ul>li:nth-child(2n+1) {
+            color: #d62b2b;
+        }
+
+        ul>li:first-child {
+            color: #6e20db;
+        }
+
+        ul>li:last-child {
+            color: #20db9d;
+        }
+
+        #age:checked+label {
+            color: green;
+        }
+
+        input:disabled {
+            background-color: teal;
+        }
+    </style>
+</head>
+
+<body>
+    <button>submit</button>
+    <input type="text">
+
+    <ul>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+        <li>four</li>
+        <li>five</li>
+    </ul>
+
+    <input type="checkbox" name="" id="age">
+    <label for="age">green kr do</label>
+
+    <input type="text" name="" id="" disabled>
+</body>
+
+</html>

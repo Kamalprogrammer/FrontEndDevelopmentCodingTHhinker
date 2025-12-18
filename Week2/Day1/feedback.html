@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback Form</title>
+    <style>
+        div{
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h2>Student Feedback Form</h2>
+        <form action="">
+            <div>
+                <label for="fName"> Full Name: </label>
+                <input type="text" maxlength="15" min="5" id="fName" name="fName" value="Full Name">
+            </div>
+            <div class="email">
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" value="email">
+            </div>
+
+            <div>
+                <label for="review">How was the class</label><br>
+                
+                <input type="radio" id="great" name="great" value="great">
+                <label for="great">Great</label>
+                <input type="radio" id="good" name="Good" value="good">
+                <label for="good">Good</label>
+                <input type="radio" id="average" name="average" value="average">
+                <label for="average">Good</label>
+            </div>
+
+            <div class="textArea">
+                <label for="textArea"> Suggestion for Improvments</label><br>   
+                <textarea name="textArea" id="textArea" ></textarea>
+            </div>
+
+            <div>
+                <label for="rate">Rate the Session(1-5)</label>
+                <input type="number" width="500px" min="0" max="5" id="rate" value="rate" name="rate" placeholder="⭐⭐⭐⭐">
+
+            </div>
+            <div class="subButton">
+                <input type="submit" name="Submitt" value="Submit Feedback" id="submit" >
+            </div>
+        </form>
+    </div>
+</body>
+</html>

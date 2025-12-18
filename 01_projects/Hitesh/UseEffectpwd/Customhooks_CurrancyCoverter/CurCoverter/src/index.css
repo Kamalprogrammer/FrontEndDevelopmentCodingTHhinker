@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Custom Scrollbar for Currency List */
+.currency-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.currency-scroll::-webkit-scrollbar-track {
+  background: #0a192f; /* dark blue track */
+  border-radius: 10px;
+}
+
+.currency-scroll::-webkit-scrollbar-thumb {
+  background-color: #2563eb; /* Tailwind blue-600 */
+  border-radius: 10px;
+  border: 2px solid #0a192f;
+}
+
+.currency-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #1d4ed8; /* Tailwind blue-700 */
+}
+
+/* Firefox Support */
+.currency-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #2563eb #0a192f;
+}

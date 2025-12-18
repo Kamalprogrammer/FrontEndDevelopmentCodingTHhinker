@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inseting Element Using React JS</title>
+</head>
+
+<body>
+    <div id="root">
+        <!-- here we will insert an element using js  -->
+    </div>
+
+</body>
+
+<!-- // we need to include react using CDN -->
+<script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script>
+
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"/></script>
+<script>
+// 1. using simple Vanila JS
+
+// const heading = document.createElement("h1")
+// heading.innerText="Hello world";
+
+// document.querySelector("#root").append(heading)
+
+// console.log(heading, root)
+
+
+
+// 2. Using ReactJS
+// const heading = React.createElement(tagName, {Attributes, Properties, Propes}, "Content")
+
+// const heading = React.createElement("h1",{id:"root"}, "Hello From React");
+    // document.getElementById("root").append(heading)
+    // console.log(heading)
+
+    // Code using bebel library
+
+
+
+
+    // 3. Using Babel
+    const app = <h1 id="head">Hellow World </h1>
+
+// console.log(app)
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(app)
+
+</script>
+
+</html>

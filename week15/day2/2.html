@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in JS</title>
+</head>
+
+<body>
+    <form action="">
+        <input type="text" id="nm" placeholder="enter your name">
+        <br><br>
+        <input type="" id="ag" placeholder="enter your name">
+        <br><br>
+
+        <!-- <button onclick="getdata()">submit</button>
+      -->
+
+        <input type="submit">
+    </form>
+    <script>
+        document.querySelector("form").addEventListener("submit",getdata)
+        function getdata(e){
+            e.preventDefault()
+            let name = document.querySelector("#nm").value;
+            let age = document.querySelector("#ag").value;
+            console.log(name,age)
+        }
+
+        // .value ka use 
+    </script>
+    <!-- forms in JS 
+
+    1. wrap all input in form tag 
+    2. use input type:submit for creating a button
+    3. always attach event on forms
+    4. always use submit event in case of form
+    5. use e.preventDefault() for stopping form default behavior of Form that is autoRefresh 
+    -->
+
+</body>
+
+</html>

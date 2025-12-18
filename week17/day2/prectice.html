@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch</title>
+</head>
+<body>
+     <h1>Lets use fetch to  </h1>
+     <h3>Here we have a API and we will access the data </h3>
+</body>
+</html>
+
+<script>
+//we never create an promise we automatically get that 
+
+let apiData = fetch("https://jsonplaceholder.typicode.com/todos")
+.then((res)=>res.json())
+.then((data)=>console.log(data))
+.catch((err)=>console.log(err))
+</script>
+
+    

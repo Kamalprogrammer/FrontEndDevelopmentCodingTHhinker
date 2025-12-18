@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise</title>
+</head>
+<body>
+    
+</body>
+</html>
+<script>
+// 1. Create a Promise
+
+const promise = new Promise((resolve, reject)=>{
+    if(true){
+        resolve("hello bhai")
+    }else{
+        reject("bura hall hei")
+    }
+});
+
+
+// 2. get value from Promise 
+
+// .then---> resolve() {FullFilled}
+// .catch --> reject() [reject]
+
+console.log(promise, typeof promise)
+
+
+// cathching value 
+promise.then((res)=>console.log("res", res))
+.catch((rej)=>console.log(rej))
+
+
+</script>

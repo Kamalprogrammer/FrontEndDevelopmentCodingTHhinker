@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS -Tranform</title>
+    <style>
+        .cont{
+            background-color: red;
+            width: 500px;
+            height: 500px;
+            position: relative;
+            /* apni insitial position se set hoga  */
+        }
+        .cont>div{
+            width: 200px;
+            height: 200px;
+            background-color: white;
+            /* position:absolute; */
+            position: absolute;
+            /* top: 50%;
+            left: 50%; */
+            bottom: 50%;
+            right: 50%;
+            transform: translate(50%, 50%);
+            /* transform: scale(2);
+            transform: rotate(20deg);
+            transform: rotate(-20deg) scale(.5); */
+            transform: skew(10deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="cont">
+        <div>inner Child</div>
+    </div>
+</body>
+</html>

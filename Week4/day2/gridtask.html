@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Prectice</title>
+    <style>
+        .cont {
+            /* align-items: center;
+            justify-items: center; */
+            display: grid;
+            /* grid-template-columns: 100px 100px 100px 100px; */
+            /* grid-template-rows: 1fr 1fr 1fr; */
+            /* grid-template-rows: 200px 200px; */
+            gap: 10px;
+            grid-template-areas: "a a b b"
+                "c d d d"
+                "e e e e";
+
+        }
+
+        .cont {
+            background-color: #5059d5;
+
+        }
+
+        .cont>div {
+            margin: 5px;
+            padding: 10px;
+            background-color: rgb(255, 255, 255);
+            color: rgb(45, 6, 6);
+            border-radius: 5px;
+        }
+
+        .a {
+            grid-area: a;
+
+        }
+
+        .b {
+            grid-area: b;
+
+        }
+
+        .c {
+            grid-area: c;
+
+        }
+
+        .d {
+            grid-area: d;
+        }
+
+        .e {
+            grid-area: e;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cont">
+        <div class="a">A</div>
+        <div class="b">B</div>
+        <div class="c">C</div>
+        <div class="d">D</div>
+        <div class="e">E</div>
+    </div>
+</body>
+
+</html>

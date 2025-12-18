@@ -1,0 +1,102 @@
+/* Import modern AI-feel font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Container styling */
+.todo-container {
+    font-family: 'Poppins', sans-serif;
+    background-color: white;
+    color: black;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Heading */
+.todo-heading {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Input section */
+.todo-input-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.todo-input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid black;
+    border-radius: 5px;
+    outline: none;
+}
+
+.todo-input:focus {
+    border-color: darkorange;
+}
+
+.todo-button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.todo-button:hover {
+    background-color: #333;
+}
+
+/* Todo list */
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Todo item */
+.todo-item {
+    background-color: #d4a017; /* Dark yellow */
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 80%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.todo-id {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.todo-title {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.todo-status {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .todo-item {
+        width: 100%;
+    }
+
+    .todo-input-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .todo-input, .todo-button {
+        width: 90%;
+    }
+}

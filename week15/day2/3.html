@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create HTML using JS </title>
+</head>
+
+<body>
+
+</body>
+
+</html>
+
+<script>
+    // let heading = document.querySelector("#head").innerHTML;
+    // console.log(heading)
+
+
+    // step 1
+    heading = document.createElement("hii");
+    // step 2 
+    heading.innerText = "hello"
+
+    // step-3
+    heading.setAttribute("id", "head")
+    console.log(heading)
+// creating an image using js 
+
+    let image = document.createElement("img" );
+    image.setAttribute("src","https://picsum.photos/536/354")
+// step-4
+    document.querySelector("body").append(heading,image)
+
+
+
+</script>

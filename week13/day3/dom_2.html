@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom-2</title>
+</head>
+<body>
+    <h1 id="head"><b>Hello World</b></h1>
+</body>
+</html>
+
+<script>
+    let heading = document.getElementById("head");
+    console.log(heading)
+    console.log(heading.innerText); //to access the inner text of the element 
+    
+    console.log(`Via innerHTML ${heading.innerHTML}`);
+    console.log(`via textContent ${heading.textContent}`)
+
+    // Write 
+    heading.innerText = "SpiderMan" //to write in an element
+    console.log(heading.innerText)
+    
+
+
+</script>

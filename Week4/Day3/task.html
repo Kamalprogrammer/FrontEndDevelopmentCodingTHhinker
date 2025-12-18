@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task -2</title>
+
+    <style>
+        .cont {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+
+        .cont>div {
+            height: 100px;
+        }
+
+        .cont>div:nth-child(1) {
+            background-color: #e89b9b;
+        }
+
+        .cont>div:nth-child(2) {
+            background-color: #e7dc75;
+        }
+
+        .cont>div:nth-child(3) {
+            background-color: #55ec55;
+        }
+
+        .cont>div:nth-child(4) {
+            background-color: #37acd3;
+        }
+
+        .cont>div:nth-child(5) {
+            background-color: #4e33b9;
+        }
+
+        .cont>div:nth-child(6) {
+            background-color: #b42591;
+        }
+
+
+        @media screen and (max-width:900px) and (min-width:450px) {
+            .cont {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media screen and (max-width:450px) {
+            .cont {
+                grid-template-columns: repeat(1, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cont">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+</body>
+
+</html>

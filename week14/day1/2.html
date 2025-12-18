@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Type of Selectors</title>
+</head>
+<body>
+    <h1 class="csk">Dhomi</h1>
+    <h2>2</h2>
+    <span class="csk">Raina</span>
+    <p>4</p>
+    <p>5</p>
+    <h5 class="rcb">Virat</h5>
+    <h3>Hello</h3>
+    <h3>World</h3>
+    <h5>7</h5>
+    <div class="csk">Jadeja</div>
+</body>
+</html>
+<script>
+    // 1. getElementByClassName Method
+
+    let cskTeam = document.getElementsByClassName("csk");
+    console.log(typeof cskTeam)//it will return a array 
+
+    console.log(cskTeam[0].innerHTML)//it will return the html content 
+    console.log(cskTeam[1].innerHTML);
+
+    for(let i= 0;i<cskTeam.length;i++){
+        console.log(cskTeam[i])
+        cskTeam[i].style.color = "red";
+    }
+
+
+    // 2.getElementByTagName
+
+    let tagTeam = document.getElementsByTagName("p");
+    console.log(typeof tagTeam);
+    for(let i=0;i<tagTeam.length;i++){
+        tagTeam[i].style.backgroundColor = "brown";
+    }
+
+    // 3.querySelector -- select 1st match query element
+
+    let queryVal = document.querySelector("body h3");
+    let query1 = document.querySelector(".csk");//to select class used .
+    console.log(query1); //it return complete element attached with that 
+
+    // 4.querySelectorAll -- select all match query elements 
+
+
+    let queryAll = document.querySelectorAll("body h3");
+    console.log(queryAll);  //return a object of all emenents 
+
+
+    // HTML Collection Vs NodeList
+
+    queryAll.forEach((el)=>{
+        console.log( el); //return an object of eleements 
+    })
+
+
+    //array does not support 
+    cskTeam.forEach((el)=>{
+        console.log(el);
+    })
+</script>

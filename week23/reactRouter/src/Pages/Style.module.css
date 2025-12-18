@@ -1,0 +1,7 @@
+.cardDisplay{
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    background: lightgreen;
+}
+

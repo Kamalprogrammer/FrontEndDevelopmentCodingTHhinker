@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Me</title>
+</head>
+<body>
+    <button>Hover Me</button>
+</body>
+</html>
+<script>
+    document.querySelector("button").addEventListener("mouseover",one);
+    document.querySelector("button").addEventListener("mouseleave",two);
+
+    function one(e){
+        // e.target.style.color = "red";
+        document.querySelector("button").style.color="red";
+    }
+    function two(){
+        document.querySelector("button").style.color = "blue"; 
+        //it will make color of the button on leav Blue
+    }
+
+</script>

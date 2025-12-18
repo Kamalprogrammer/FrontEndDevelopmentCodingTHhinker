@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Color Picker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      text-align: center;
+    }
+    canvas {
+      max-width: 100%;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+      cursor: crosshair;
+    }
+    #colorBox {
+      width: 100px;
+      height: 100px;
+      margin: 20px auto;
+      border: 2px solid #000;
+    }
+  </style>
+</head>
+<body>
+  <h2>🎨 Image Color Picker Tool</h2>
+  
+  <input type="file" id="imageUpload" accept="image/*"><br>
+  <canvas id="canvas"></canvas>
+  
+  <div id="colorBox"></div>
+  <p><strong>RGB:</strong> <span id="rgbValue">-</span></p>
+  <p><strong>HEX:</strong> <span id="hexValue">-</span></p>
+
+  <script>
+    const imageUpload = document.getElementById('imageUpload');
+    const canvas = document.getElementById('canvas');
+    const ctx = canvas.getContext('2d');
+    const colorBox = document.getElementById('colorBox');
+    const rgbText = document.getElementById('rgbValue');
+    const hexText = document.getElementById('hexValue');
+
+    imageUpload.addEventListener('change', function () {
+      const file = this.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      const img = new Image();
+
+      reader.onload = function (e) {
+        img.onload = function () {
+          canvas.width = img.width;
+          canvas.height = img.height;
+          ctx.drawImage(img, 0, 0);
+        };
+        img.src = e.target.result;
+      };
+
+      reader.readAsDataURL(file);
+    });
+
+    canvas.addEventListener('click', function (e) {
+      const x = e.offsetX;
+      const y = e.offsetY;
+      const pixel = ctx.getImageData(x, y, 1, 1).data;
+      const rgb = `rgb(${pixel[0]}, ${pixel[1]}, ${pixel[2]})`;
+      const hex = rgbToHex(pixel[0], pixel[1], pixel[2]);
+
+      colorBox.style.backgroundColor = hex;
+      rgbText.textContent = rgb;
+      hexText.textContent = hex;
+    });
+
+    function rgbToHex(r, g, b) {
+      return "#" + [r, g, b].map(x =>
+        x.toString(16).padStart(2, '0')
+      ).join('');
+    }
+  </script>
+</body>
+</html>

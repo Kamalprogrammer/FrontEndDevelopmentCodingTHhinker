@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyHos: Dr. Review</title>
+    <style>
+        .top {
+            text-align: center;
+            /* justify-content: center; */
+            margin: auto;
+            width: 50%;
+        }
+
+        .faculty {
+            text-align: center;
+            display: grid;
+            margin: auto;
+            width: 80%;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+
+
+        }
+
+        .one {
+
+            margin: 5px;
+            padding: 0px 0px 10px;
+            box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+        }
+
+        button {
+            /* margin: auto;
+             */
+
+            justify-content: space-between;
+
+             
+        }
+
+        .button span {
+            padding: 10px 7px;
+            background-color: #ededed;
+            border-radius: 10px;
+            color: blue;
+            font-weight: 700;
+            border: none;
+        }
+
+        .button button {
+            padding: 10px 7px;
+            background-color: #f3780c;
+            border-radius: 10px;
+            color: rgb(255, 255, 255);
+            font-weight: 700;
+        }
+
+        .one img {
+            width: 100%;
+            margin-bottom: 0px;
+
+
+        }
+
+        .facility {
+            width: 80%;
+            display: grid;
+            grid-template-columns: 33% 33% 33%;
+            /* grid-template-rows: auto; */
+            margin: auto;
+        }
+        .facility>div{
+            text-align: center;
+
+        }
+        .facility>div img{
+            width: 50%;
+
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top">
+        <h2>Our Specialist</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate enim veritatis ullam tenetur quos
+            explicabo corrupti non voluptas totam molestias?</p>
+    </div>
+
+    <div class="faculty">
+        <div class="one">
+            <img src="./dr..jpg" alt="google.com">
+            <p>Dr. Name</p>
+            <p>Specialist</p>
+            <p>Discribe more about how many he had killed by his injection</p>
+            <div class="button">
+                <a href="http://skillswale.com">Know More</a>
+                <button>Book Now</button>
+            </div>
+        </div>
+        <div class="one">
+            <img src="./dr..jpg" alt="google.com">
+            <h3>Dr. Name</h3>
+            <p>Specialist</p>
+            <p>Discribe more about how many he had killed by his injection</p>
+            <div class="button">
+                <span>Know More</span>
+                <button>Book Now</button>
+            </div>
+        </div>
+        <div class="one">
+            <img src="./dr..jpg" alt="google.com">
+            <h3>Dr. Name</h3>
+            <p>Specialist</p>
+            <p>Discribe more about how many he had killed by his injection</p>
+            <div class="button">
+                <span>Know More</span>
+                <button>Book Now</button>
+            </div>
+        </div>
+        <div class="one">
+            <img src="./dr..jpg" alt="google.com">
+            <h3>Dr. Name</h3>
+            <p>Specialist</p>
+            <p>Discribe more about how many he had killed by his injection</p>
+            <div class="button">
+                <span>Know More</span>
+                <button>Book Now</button>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="facility">
+        <div>
+            <img src="data:image/png;base64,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" " alt="">
+            <p>Teeth Welding</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit, facilis!</p>
+        </div>
+        <div>
+            <img src="data:image/png;base64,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" " alt="">
+            <p>Teeth Welding</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit, facilis!</p>
+        </div>
+        <div>
+            <img src="data:image/png;base64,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" " alt="">
+            <p>Teeth Welding</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit, facilis!</p>
+        </div>
+        <div>
+            <img src="data:image/png;base64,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" " alt="">
+            <p>Teeth Welding</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit, facilis!</p>
+        </div>
+        <div>
+            <img src="data:image/png;base64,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" " alt="">
+            <p>Teeth Welding</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit, facilis!</p>
+        </div>
+        <div>
+            <img src="data:image/png;base64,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" " alt="">
+            <p>Teeth Welding</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit, facilis!</p>
+        </div>
+       
+
+    </div>
+</body>
+
+</html>

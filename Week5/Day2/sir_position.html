@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position</title>
+    <style>
+        .cont {
+            height: 1200px;
+            padding: 20px;
+            border: 1px solid red;
+        }
+
+        .Static {
+            position: static;
+            padding: 20px;
+            background-color: #e0a5a5;
+        }
+
+        .Relative {
+            padding: 20px;
+            position: relative;
+            top: 50px;
+            left: 80px;
+            border: 3px solid green;
+        }
+
+        .Absolute {
+            padding: 20px;
+            position: absolute;
+            top: 10px;
+            right: 50px;
+            border: 3px solid rgb(221, 34, 193);
+        }
+
+        .Fixed {
+            padding: 20px;
+            position: fixed;
+            right: 10px;
+            bottom: 50px;
+            border: 3px solid rgb(221, 34, 193);
+        }
+
+        .sticky {
+            padding: 20px;
+            position: sticky;
+            top: 0px;
+            background-color: #2cd4e3;
+        }
+    </style>
+</head>
+
+<body>
+    <!--CSS Position: Static, relative,absolute, fixed, sticky  -->
+
+    <div class="cont">
+        <div class="Static">Static Position</div>
+        <div class="Relative"> Relative position</div>
+        <div class="Absolute"> Absolute position</div>
+        <div class="Fixed"> Fixed position</div>
+    </div>
+
+    <div class="cont">
+        <div class="sticky">sticky nav bar </div>
+    </div>
+
+    <div class="cont">
+        hello
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Value from Input Tag </title>
+</head>
+<body>
+    <label for="name">Name: </label>
+    <input type="text" id="nm" placeholder="Enter Your Name">
+    <br><br>
+    <h1 id="yr">Your Name</h1>
+
+    <button onclick="getValue()">Get Value</button>
+</body>
+</html>
+
+<script>
+    function getValue(){
+        // console.log("checking function functionality on cick")
+        let name = document.getElementById("nm").value;
+        console.log(name);
+        alert(name);
+
+        document.getElementById("yr").innerText = name; 
+        //it will insert the value "Sonu" on Your Name 
+
+    }
+</script>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1>Coding Thinker Calculator</h1>
+    <div id="calculator">
+        <div id="input"></div>
+        <div id="keyboard">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div id="black">+</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div id="black">-</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+            <div id="black">*</div>
+            <div id="red">C</div>
+            <div>0</div>
+            <div id="black">=</div>
+            <div id="black">/</div>
+
+        </div>
+    </div>
+</body>
+</html>
+    <script>
+
+        let bag = ""
+        let keys = document.querySelectorAll("#keyboard>div");
+        console.log(keys);
+
+        for(let i  = 0;i<keys.length;i++){
+            keys[i].addEventListener("click",mycal);
+        }
+
+        function mycal(e){
+            // console.log("hii")
+            let targetNumber = e.target.innerText;
+            // console.log(targetNumber)
+
+            if(targetNumber == "C"){
+                bag = "";
+                document.querySelector("#input").innerText = bag;
+
+            }
+            else if(targetNumber ==" ="){
+                let ans  = eval(bag);
+                document.querySelector("#input").innerText = ans;
+            }
+
+            else{
+                bag += targetNumber
+                document.querySelector("#input").innerText = bag;
+            }
+        }
+
+    </script>
